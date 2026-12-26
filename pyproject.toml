@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "github-repo-pipeline"
+version = "0.1.0"
+description = "Collect GitHub repository metadata into dated SQLite snapshots"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["github_repo_pipeline"]
+
+[tool.setuptools.package-data]
+github_repo_pipeline = ["sql/*.sql"]
